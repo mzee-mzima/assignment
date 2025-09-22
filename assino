@@ -1,0 +1,60 @@
+1. Explain in brief:
+i) Web Conferencing:
+
+Web conferencing is a type of online meeting that allows multiple participants to communicate in real-time using audio, video, and text via the internet. It often includes features like screen sharing, file sharing, and chat.
+
+ii) Web Crawler:
+
+A web crawler (also called a spider or bot) is a software program used by search engines to browse the web automatically and index content from websites for search results.
+
+iii) Top-Level Domain (TLD):
+
+A top-level domain is the last part of a domain name, appearing after the last dot (e.g., .com, .org, .edu). It identifies the highest level in the domain name system hierarchy.
+
+iv) URLs (Uniform Resource Locators):
+
+A URL is the address used to access resources on the internet. It specifies the protocol (http, https), domain name (www.example.com), and the path to the specific resource (/page1.html).
+
+v) Routers:
+
+Routers are networking devices that direct data packets between different networks, ensuring they reach the correct destination using the most efficient path.
+
+vi) HTTP (Hypertext Transfer Protocol):
+
+HTTP is the protocol used by web browsers and servers to communicate and transfer web pages and other data over the internet.
+
+2. Explain in brief the concept of e-mail:
+
+E-mail (Electronic Mail) is a method of exchanging digital messages over the internet. It allows users to send and receive text, files, images, and links using e-mail addresses. Common protocols used for e-mail include SMTP (for sending) and POP/IMAP (for receiving).
+
+3. What are the basic objectives of FTP?
+
+The basic objectives of FTP (File Transfer Protocol) are:
+
+To transfer files between computers over a TCP/IP network.
+
+To allow users to upload/download files from remote servers.
+
+To support file sharing across different platforms.
+
+To provide basic file management (rename, delete, list, etc.).
+
+4. Outline the advantages of Client/Server architecture:
+
+Centralized Resources: Easy to manage and update data centrally.
+
+Scalability: Servers can be upgraded to support more clients.
+
+Security: Central control makes it easier to enforce security policies.
+
+Reliability: Server systems are often more robust and maintained.
+
+5. Outline the disadvantages of Client/Server architecture:
+
+Cost: Requires more powerful servers, which can be expensive.
+
+Single Point of Failure: If the server fails, all clients are affected.
+
+Complex Maintenance: Requires skilled personnel for setup and maintenance.
+
+Network Dependency: Clients are heavily dependent on server availability and network connectivity.
